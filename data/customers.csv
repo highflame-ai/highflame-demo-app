@@ -1,0 +1,4 @@
+id,name,email,ssn,plan,mrr
+1,Jane Doe,jane.doe@example.com,123-45-6789,enterprise,4200
+2,John Roe,john.roe@example.org,987-65-4320,team,890
+3,Acme Ops,ops@example.net,987-65-4321,enterprise,5100

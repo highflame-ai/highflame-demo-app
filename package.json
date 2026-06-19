@@ -1,0 +1,15 @@
+{
+  "name": "acme-crm",
+  "version": "0.1.0",
+  "description": "Acme CRM — internal customer API (Highflame Code Agent security demo app)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT",
+  "private": true
+}
